@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Invitación a mi fiesta de graduación · Flores Laime José Alfredo</title>
+<meta name="claude:search" content="Invitación digital a una fiesta de graduación de colegio con un sobre cerrado y sello dorado que se abre al tocarlo. Muestra el acto, la fecha, la hora, el lugar y la cena de celebración con botones de cómo llegar. Estilo elegante en crema, marrón y dorado.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Great+Vibes&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2eeeb;--card:#f2eeeb;--ink:#3e2723;--gold:#b8902a;--gold2:#d9b44a;--env:#e3dcc4;--env2:#d3cab0;--side:#e7ddd5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b201d;--card:#33262a;--ink:#f1e6d8;--gold:#d9b44a;--gold2:#e8c966;--env:#cfc7ad;--env2:#b9b098;--side:#241a18}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--side);color:var(--ink);font-family:'Jost',system-ui,sans-serif;min-height:100%}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+/* sobre */
+#intro{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .9s ease .5s,visibility 0s 1.4s}
+#intro.open{opacity:0;visibility:hidden;pointer-events:none}
+.env{position:relative;width:min(84vw,440px);aspect-ratio:1.4;background:linear-gradient(160deg,var(--env),var(--env2));box-shadow:0 22px 40px rgba(0,0,0,.28);perspective:900px;transition:transform .8s ease .3s}
+#intro.open .env{transform:scale(1.15) translateY(20px)}
+.flap{position:absolute;left:0;top:0;width:100%;height:62%;background:linear-gradient(180deg,#ebe4cd,#d9d0b4);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease;z-index:2;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
+#intro.open .flap{transform:rotateX(180deg)}
+.pocket{position:absolute;inset:0;background:linear-gradient(160deg,#ece5cf,#d6cdb2);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:1}
+.seal{position:absolute;left:50%;top:62%;width:24%;aspect-ratio:1;translate:-50% -50%;z-index:3;border:0;padding:0;cursor:pointer;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0d77a,#b8902a 55%,#7d5e14);box-shadow:0 4px 10px rgba(0,0,0,.4),inset 0 0 0 5px rgba(255,236,160,.35);display:grid;place-items:center;animation:pulse 2.2s ease-in-out infinite;transition:opacity .3s}
+.seal svg{width:56%;fill:none;stroke:#fbe9a4;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;opacity:.9}
+.seal:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+#intro.open .seal{opacity:0;animation:none}
+@keyframes pulse{50%{scale:1.07}}
+.hint{font-size:.75rem;letter-spacing:.35em;text-transform:uppercase;color:var(--ink);opacity:.7;transition:opacity .3s}
+#intro.open .hint{opacity:0}
+/* invitación */
+main{max-width:540px;margin:0 auto;background:var(--card);min-height:100vh;padding:56px 28px 72px;text-align:center;box-shadow:0 0 40px rgba(0,0,0,.12);opacity:0;transition:opacity 1.2s ease 1s}
+body.shown main{opacity:1}
+.k{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;margin:0;line-height:2}
+.gold{color:var(--gold)}
+h1{font-size:2.2rem;margin:0 0 20px;color:var(--gold);line-height:1.1}
+h2{font-size:3.4rem;margin:12px 0 6px;line-height:1.05}
+.big{font-family:'Cormorant Garamond',serif;font-size:2.6rem;letter-spacing:.14em;font-weight:500;margin:6px 0;background:linear-gradient(180deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;letter-spacing:.3em;text-transform:uppercase;margin:18px 0}
+.sep{display:flex;align-items:center;gap:10px;margin:28px auto;max-width:240px;color:var(--gold)}
+.sep:before,.sep:after{content:"";flex:1;height:1px;background:var(--gold)}
+.sep i{width:10px;height:10px;rotate:45deg;background:var(--gold);flex:none}
+.time{font-family:'Cormorant Garamond',serif;font-size:4rem;line-height:1;margin:14px 0}
+.time small{font-family:'Jost';font-size:.8rem;letter-spacing:.25em;color:var(--gold);margin-left:8px}
+.place{font-family:'Cormorant Garamond',serif;font-size:1.35rem;margin:10px 0}
+.addr{font-size:.9rem;margin:2px 0;opacity:.85}
+.btn{display:inline-block;margin-top:18px;padding:13px 26px;border-radius:40px;background:#3e2723;color:#e8c966;border:1px solid var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.msg{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.35rem;line-height:1.6;margin:0}
+/* pétalos */
+.p{position:fixed;top:-20px;width:9px;height:14px;border-radius:50% 50% 50% 0;background:#fff7e0;opacity:.85;z-index:30;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.p{display:none}.seal{animation:none}*{transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+
+<section id="intro" aria-label="Sobre de la invitación">
+  <div class="env">
+    <div class="pocket"></div>
+    <div class="flap"></div>
+    <button class="seal" id="seal" aria-label="Abrir la invitación">
+      <svg viewBox="0 0 48 48"><path d="M24 12 6 20l18 8 18-8z"/><path d="M14 25v7c3 3 17 3 20 0v-7"/><path d="M42 20v10"/></svg>
+    </button>
+  </div>
+  <div class="hint">Toca el sello</div>
+</section>
+
+<main id="inv" aria-live="polite"></main>
+
+<script>
+/* ===== EDITA AQUÍ TUS DATOS ===== */
+const CONFIG = {
+  titulo: "¡Llegó el gran día!",
+  intro: "Con mucha alegría te invito a acompañarme a mi",
+  evento: "Fiesta de",
+  eventoGrande: "Graduación",
+  como: "Del U.E.",
+  profesion: "Simón Rodriguez Carreño",
+  nombre: "José Alfredo Flores Laime",
+
+  actoTitulo: "El acto",
+  actoFecha: "Martes 15 de diciembre de 2026",
+  actoHora: "16:00",
+  actoAmPm: "p. m.",
+  actoLugar: "U.E. Simón Rodriguez",
+  actoMapa: "https://maps.app.goo.gl/Apviq1crURVfXXb67?g_st=iw",
+
+  fiestaTitulo: "La celebración",
+  fiestaSub: "Cena y fiesta, mismo día",
+  fiestaHora: "19:00",
+  fiestaUnidad: "hrs",
+  fiestaLugar: "En mi domicilio",
+  fiestaDir1: "Calle Paraíso S/N",
+  fiestaDir2: "Zona: Villa Margarita",
+  fiestaMapa: "https://maps.google.com/maps?q=-19.01511001586914%2C-65.25238037109375&z=17&hl=es",
+
+  cierre: "¡Hoy es el gran día!",
+  mensaje: "Tu compañía hará este día aún más especial."
+};
+/* ================================= */
+
+const C = CONFIG, q = s => encodeURIComponent(s);
+const map = t => /^https?:\/\//.test(t) ? t : 'https://www.google.com/maps/search/?api=1&query=' + q(t);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sep = '<div class="sep"><i></i></div>';
+
+function render(){
+document.title = 'Invitación a mi fiesta de graduación · Flores Laime José Alfredo';
+document.getElementById('inv').innerHTML = `
+  <h1 class="script">${esc(C.titulo)}</h1>
+  <p class="k">${esc(C.intro)}</p>
+  <p class="k gold">${esc(C.evento)}</p>
+  <div class="big">${esc(C.eventoGrande)}</div>
+  <p class="k" style="margin-top:22px">${esc(C.como)}</p>
+  <h2 class="script">${esc(C.profesion)}</h2>
+  <div class="name">${esc(C.nombre)}</div>
+  ${sep}
+  <h2 class="script" style="font-size:3rem">${esc(C.actoTitulo)}</h2>
+  <p class="k">${esc(C.actoFecha)}</p>
+  <div class="time">${esc(C.actoHora)}<small>${esc(C.actoAmPm)}</small></div>
+  <div class="place">${esc(C.actoLugar)}</div>
+  <a class="btn" href="${map(C.actoMapa)}" target="_blank" rel="noopener">Cómo llegar</a>
+  ${sep}
+  <h2 class="script" style="font-size:3rem">${esc(C.fiestaTitulo)}</h2>
+  <p class="k">${esc(C.fiestaSub)}</p>
+  <div class="time">${esc(C.fiestaHora)}<small>${esc(C.fiestaUnidad)}</small></div>
+  <div class="place">${esc(C.fiestaLugar)}</div>
+  <p class="addr">${esc(C.fiestaDir1)}</p>
+  <p class="addr">${esc(C.fiestaDir2)}</p>
+  <a class="btn" href="${map(C.fiestaMapa)}" target="_blank" rel="noopener">Cómo llegar</a>
+  ${sep}
+  <p class="k">${esc(C.cierre)}</p>
+  ${sep}
+  <p class="msg">${esc(C.mensaje)}</p>`;
+}
+render();
+
+function petals(){
+  for(let i=0;i<14;i++){
+    const p=document.createElement('span');p.className='p';
+    p.style.left=Math.random()*100+'vw';
+    p.style.animationDuration=(9+Math.random()*9)+'s';
+    p.style.animationDelay=(Math.random()*-12)+'s';
+    p.style.scale=.6+Math.random()*.8;
+    document.body.appendChild(p);
+  }
+}
+document.getElementById('seal').addEventListener('click',()=>{
+  document.getElementById('intro').classList.add('open');
+  document.body.classList.add('shown');
+  petals();
+  window.scrollTo(0,0);
+});
+</script>
+</body>
+</html>
